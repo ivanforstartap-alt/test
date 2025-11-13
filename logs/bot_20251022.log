@@ -1,0 +1,250 @@
+2025-10-22 22:27:05,644 - src.utils.logger - INFO - Logging configured
+2025-10-22 22:27:05,647 - src.database.db - INFO - Database initialized
+2025-10-22 22:27:05,663 - src.utils.logger - INFO - Starting bot...
+2025-10-22 22:27:05,920 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getMe "HTTP/1.1 200 OK"
+2025-10-22 22:27:06,002 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/deleteWebhook "HTTP/1.1 200 OK"
+2025-10-22 22:27:06,004 - telegram.ext.Application - INFO - Application started
+2025-10-22 22:27:16,335 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:27:26,444 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:27:36,552 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:27:45,742 - src.utils.logger - INFO - Logging configured
+2025-10-22 22:27:45,743 - src.database.db - INFO - Database initialized
+2025-10-22 22:27:45,758 - src.utils.logger - INFO - Starting bot...
+2025-10-22 22:27:46,040 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getMe "HTTP/1.1 200 OK"
+2025-10-22 22:27:46,127 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/deleteWebhook "HTTP/1.1 200 OK"
+2025-10-22 22:27:46,131 - telegram.ext.Application - INFO - Application started
+2025-10-22 22:27:46,408 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:27:46,409 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:27:46,410 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:27:50,496 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:27:50,497 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:27:50,497 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:27:51,614 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:27:51,630 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:27:51,637 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:27:56,229 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:27:56,230 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:27:56,231 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:27:57,818 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:27:57,820 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:27:57,820 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:03,167 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:03,168 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:03,168 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:05,502 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:05,503 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:05,503 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:08,969 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:08,970 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:08,970 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:12,443 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:12,444 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:12,444 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:17,845 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:17,845 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:17,846 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:23,152 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:23,153 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:23,154 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:31,066 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:31,066 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:31,066 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:31,396 - src.utils.logger - INFO - Logging configured
+2025-10-22 22:28:31,397 - src.database.db - INFO - Database initialized
+2025-10-22 22:28:31,415 - src.utils.logger - INFO - Starting bot...
+2025-10-22 22:28:31,659 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getMe "HTTP/1.1 200 OK"
+2025-10-22 22:28:31,747 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/deleteWebhook "HTTP/1.1 200 OK"
+2025-10-22 22:28:31,748 - telegram.ext.Application - INFO - Application started
+2025-10-22 22:28:35,019 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:35,021 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:35,021 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:38,956 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:38,957 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:38,957 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:43,042 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:43,044 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:43,045 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:46,691 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:46,691 - telegram.ext.Updater - ERROR - Error while getting Updates: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:46,691 - src.utils.logger - ERROR - Update None caused error Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:52,481 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:52,481 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 409 Conflict"
+2025-10-22 22:28:52,482 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:28:52,482 - telegram.ext.Application - INFO - Application is stopping. This might take a moment.
+2025-10-22 22:28:52,482 - telegram.ext.Application - INFO - Application.stop() complete
+2025-10-22 22:28:52,481 - telegram.ext.Updater - ERROR - Error while calling `get_updates` one more time to mark all fetched updates as read: %s. Suppressing error to ensure graceful shutdown. When polling for updates is restarted, updates may be fetched again. Please adjust timeouts via `ApplicationBuilder` or the parameter `get_updates_request` of `Bot`.
+Traceback (most recent call last):
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/ext/_updater.py", line 433, in _get_updates_cleanup
+    await self.bot.get_updates(
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/request/_baserequest.py", line 381, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:52,481 - telegram.ext.Updater - ERROR - Error while calling `get_updates` one more time to mark all fetched updates as read: %s. Suppressing error to ensure graceful shutdown. When polling for updates is restarted, updates may be fetched again. Please adjust timeouts via `ApplicationBuilder` or the parameter `get_updates_request` of `Bot`.
+Traceback (most recent call last):
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/ext/_updater.py", line 433, in _get_updates_cleanup
+    await self.bot.get_updates(
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/ext/_extbot.py", line 558, in get_updates
+    updates = await super().get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/_bot.py", line 525, in decorator
+    result = await func(self, *args, **kwargs)  # skipcq: PYL-E1102
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/_bot.py", line 3584, in get_updates
+    await self._post(
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/_bot.py", line 613, in _post
+    return await self._do_post(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/ext/_extbot.py", line 340, in _do_post
+    return await super()._do_post(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/_bot.py", line 641, in _do_post
+    return await request.post(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/request/_baserequest.py", line 200, in post
+    result = await self._request_wrapper(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/traft/tzeshka/venv/lib/python3.11/site-packages/telegram/request/_baserequest.py", line 381, in _request_wrapper
+    raise Conflict(message)
+telegram.error.Conflict: Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2025-10-22 22:28:52,487 - telegram.ext.Application - INFO - Application is stopping. This might take a moment.
+2025-10-22 22:28:52,487 - telegram.ext.Application - INFO - Application.stop() complete
+2025-10-22 22:28:52,487 - telegram.ext.Application - INFO - Application is stopping. This might take a moment.
+2025-10-22 22:28:52,487 - telegram.ext.Application - INFO - Application.stop() complete
+2025-10-22 22:28:59,446 - src.utils.logger - INFO - Logging configured
+2025-10-22 22:28:59,446 - src.database.db - INFO - Database initialized
+2025-10-22 22:28:59,461 - src.utils.logger - INFO - Starting bot...
+2025-10-22 22:28:59,716 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getMe "HTTP/1.1 200 OK"
+2025-10-22 22:28:59,799 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/deleteWebhook "HTTP/1.1 200 OK"
+2025-10-22 22:28:59,801 - telegram.ext.Application - INFO - Application started
+2025-10-22 22:29:10,056 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:29:20,152 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:29:30,267 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:29:40,403 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:29:50,498 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:30:00,592 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:30:10,696 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:30:20,787 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:30:30,935 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:30:41,064 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:30:51,159 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:01,255 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:11,352 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:15,268 - src.utils.logger - INFO - Logging configured
+2025-10-22 22:31:15,270 - src.database.db - INFO - Database initialized
+2025-10-22 22:31:15,289 - src.utils.logger - INFO - Starting bot...
+2025-10-22 22:31:18,449 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getMe "HTTP/1.1 200 OK"
+2025-10-22 22:31:18,535 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/deleteWebhook "HTTP/1.1 200 OK"
+2025-10-22 22:31:18,536 - telegram.ext.Application - INFO - Application started
+2025-10-22 22:31:21,445 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:25,222 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:25,229 - src.database.db - INFO - User 6750739892 added to database
+2025-10-22 22:31:25,544 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:31:27,618 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:27,739 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:31:31,542 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:32,752 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:33,104 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:31:36,139 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:36,256 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:31:38,538 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:38,684 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:31:41,502 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:41,514 - src.database.db - INFO - Card 1 added for user 6750739892
+2025-10-22 22:31:41,638 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:41,671 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:31:41,671 - src.handlers.card_handlers - INFO - Card 1 created by user 6750739892
+2025-10-22 22:31:46,741 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:47,753 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:31:51,747 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:31:56,915 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:01,877 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:07,015 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:08,985 - src.utils.logger - INFO - Logging configured
+2025-10-22 22:32:08,985 - src.database.db - INFO - Database initialized
+2025-10-22 22:32:09,001 - src.utils.logger - INFO - Starting bot...
+2025-10-22 22:32:09,445 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getMe "HTTP/1.1 200 OK"
+2025-10-22 22:32:09,534 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/deleteWebhook "HTTP/1.1 200 OK"
+2025-10-22 22:32:09,535 - telegram.ext.Application - INFO - Application started
+2025-10-22 22:32:12,004 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:19,279 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:20,827 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:20,830 - src.database.db - INFO - User 6750739892 added to database
+2025-10-22 22:32:21,215 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:22,133 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:22,785 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:23,060 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:24,673 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:24,859 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:29,975 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:30,401 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-10-22 22:32:30,403 - src.database.db - INFO - Card 1 status updated to approved
+2025-10-22 22:32:30,541 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/editMessageText "HTTP/1.1 200 OK"
+2025-10-22 22:32:30,543 - src.handlers.admin_handlers - INFO - Card 1 approved by admin 6750739892
+2025-10-22 22:32:32,225 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:32,503 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:32,688 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:35,655 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:35,785 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:37,918 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:38,188 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:39,234 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:39,480 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:40,466 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:40,580 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:42,322 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:43,031 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:43,222 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:46,520 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:46,707 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:48,505 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:48,508 - src.database.db - INFO - Card 2 added for user 6750739892
+2025-10-22 22:32:48,678 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:48,680 - src.handlers.card_handlers - INFO - Card 2 created by user 6750739892
+2025-10-22 22:32:50,033 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:50,162 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:51,593 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:52,363 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/sendMessage "HTTP/1.1 200 OK"
+2025-10-22 22:32:52,423 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:57,388 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:32:57,677 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/answerCallbackQuery "HTTP/1.1 200 OK"
+2025-10-22 22:32:57,682 - src.database.db - INFO - Card 2 status updated to approved
+2025-10-22 22:32:57,824 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/editMessageText "HTTP/1.1 200 OK"
+2025-10-22 22:32:57,826 - src.handlers.admin_handlers - INFO - Card 2 approved by admin 6750739892
+2025-10-22 22:33:02,514 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:33:07,481 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:33:12,618 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:33:17,569 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:33:22,731 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:33:27,667 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:33:32,841 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:33:37,764 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:33:42,992 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:33:47,854 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7996327627:AAGOjCAMJ2YFWJ2ad3bbV3NxeeYE7uZFZqA/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:33:53,120 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:34:03,208 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:34:13,297 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:34:23,390 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:34:33,518 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:34:43,623 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:34:53,714 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
+2025-10-22 22:35:03,827 - httpx - INFO - HTTP Request: POST https://api.telegram.org/bot7857396619:AAE_knsNPN-YEBNDEbS2xtjvzFdkxn5Fp5c/getUpdates "HTTP/1.1 200 OK"
